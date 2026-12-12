@@ -1,0 +1,6 @@
+id=coloros_euicc_restore
+name=ColorOS eUICC (cos-esim, temp-root)
+version=1.2.0
+versionCode=3
+author=Danel (cos-esim); temporary-root adaptation by onlymykazari
+description=ColorOS eSim Restoration, adapted for temporary root. Restores the native eSIM entry and the Google LPA for removable eUICC cards in SIM2, and works without a real reboot. Needs a one-time "Unmount modules" exemption for com.google.android.euicc.
